@@ -13,11 +13,39 @@ public class DaftarSPKLU {
         isiDataAwal();
     }
 
-    private void tambah(SPKLU s) {
+    // Menambah lokasi baru. Mengembalikan false jika kapasitas sudah penuh.
+    public boolean tambah(SPKLU s) {
         if (jumlah < daftar.length) {
             daftar[jumlah] = s;
             jumlah++;
+            return true;
         }
+        return false;
+    }
+
+    // Menghapus lokasi dari daftar. Mengembalikan false jika lokasi tidak ditemukan.
+    public boolean hapus(SPKLU s) {
+        for (int i = 0; i < jumlah; i++) {
+            if (daftar[i] == s) {
+                // geser semua data setelahnya satu posisi ke kiri
+                for (int j = i; j < jumlah - 1; j++) {
+                    daftar[j] = daftar[j + 1];
+                }
+                daftar[jumlah - 1] = null;
+                jumlah--;
+                return true;
+            }
+        }
+        return false;
+    }
+
+    // Mengambil seluruh lokasi yang tersimpan
+    public SPKLU[] getSemua() {
+        SPKLU[] semua = new SPKLU[jumlah];
+        for (int i = 0; i < jumlah; i++) {
+            semua[i] = daftar[i];
+        }
+        return semua;
     }
 
     // Data SPKLU di Kota Bandar Lampung.

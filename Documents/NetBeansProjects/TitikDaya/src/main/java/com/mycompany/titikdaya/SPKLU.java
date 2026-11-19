@@ -11,8 +11,13 @@ public class SPKLU extends Lokasi {
     public SPKLU(String nama, String alamat, String kecamatan, String fasilitas) {
         super(nama, alamat, kecamatan); // memanggil constructor superclass
         setFasilitas(fasilitas);
-        // Tautan Google Maps dibuat otomatis dari nama tempat + kota
-        String kataKunci = (nama + " Bandar Lampung").replace(" ", "+").replace("'", "%27");
+        perbaruiLinkMaps();
+    }
+
+    // Membuat ulang tautan Google Maps dari nama tempat + kota
+    // (dipanggil saat data dibuat dan setiap kali nama lokasi diubah)
+    public void perbaruiLinkMaps() {
+        String kataKunci = (getNama() + " Bandar Lampung").replace(" ", "+").replace("'", "%27");
         this.linkMaps = "https://www.google.com/maps/search/?api=1&query=" + kataKunci;
     }
 
