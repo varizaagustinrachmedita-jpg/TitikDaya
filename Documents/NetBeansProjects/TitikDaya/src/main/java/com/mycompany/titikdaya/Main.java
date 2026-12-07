@@ -1,5 +1,7 @@
 package com.mycompany.titikdaya;
 
+import com.mycompany.titikdaya.model.DaftarSPKLU;
+import com.mycompany.titikdaya.model.SPKLU;
 import java.util.Scanner;
 
 /**

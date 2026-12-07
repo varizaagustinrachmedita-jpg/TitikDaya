@@ -1,0 +1,9 @@
+SPKLU El's Coffee Roastery|Jl. Soekarno Hatta (Bypass)|Rajabasa|Kafe
+SPKLU Kantor PLN UP3 Tanjung Karang|Jl. Diponegoro|Enggal|Kantor layanan PLN
+SPKLU Hotel Holiday Inn|Jl. Kamboja No. 1|Tanjung Karang Timur|Hotel, restoran, area parkir
+SPKLU Aston Lampung City Hotel|Jl. Gatot Subroto No. 81|Teluk Betung Utara|Hotel
+SPKLU Kantor PLN UID Lampung|Jl. Z.A. Pagar Alam|Kedaton|Kantor PLN
+SPKLU IIB Darmajaya|Jl. Z.A. Pagar Alam No. 93|Kedaton|Kampus
+SPKLU Transmart Lampung|Jl. Sultan Agung|Way Halim|Pusat perbelanjaan
+SPKLU Mall Boemi Kedaton|Jl. Teuku Umar No. 1|Kedaton|Pusat perbelanjaan
+SPKLU Taman Santap Rumah Kayu|Jl. Arif Rahman Hakim No. 45|Kedaton|Restoran

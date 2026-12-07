@@ -1,9 +1,6 @@
-package com.mycompany.titikdaya;
+package com.mycompany.titikdaya.model;
 
-/**
- * Superclass: menyimpan data umum sebuah lokasi.
- * Menerapkan Encapsulation (atribut private + getter/setter).
- */
+
 public class Lokasi {
     private String nama;
     private String alamat;

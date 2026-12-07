@@ -1,9 +1,8 @@
-package com.mycompany.titikdaya;
+package com.mycompany.titikdaya.model;
 
-/**
- * Subclass dari Lokasi (Inheritance).
- * Menambahkan data khusus SPKLU: fasilitas dan tautan Google Maps.
- */
+import com.mycompany.titikdaya.model.Lokasi;
+
+
 public class SPKLU extends Lokasi {
     private String fasilitas;
     private String linkMaps;
